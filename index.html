@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIE 餐厅 · 时间与美食</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, 'Segoe UI', Roboto, sans-serif; }
+        body { background: #d4e6d9; display: flex; align-items: center; justify-content: center; padding: 25px; min-height: 100vh; }
+        .card { max-width: 1300px; background: rgba(255,255,255,0.85); backdrop-filter: blur(5px); border-radius: 50px; padding: 35px; box-shadow: 0 20px 40px #2f4d3c; }
+        h1 { font-size: 2.8rem; color: #1d4d2b; display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; }
+        .sub { font-size: 1.3rem; background: #40835430; padding: 10px 25px; border-radius: 40px; margin-bottom: 30px; border-left: 6px solid #2a763f; }
+        table { width: 100%; border-collapse: collapse; border-radius: 30px; overflow: hidden; box-shadow: 0 10px 25px #1f4029; background: white; }
+        th { background: #154f27; color: white; font-size: 1.4rem; padding: 20px; text-align: left; border-right: 1px solid #47945b; }
+        td { padding: 25px; background: white; border-bottom: 1px solid #b8dac4; vertical-align: top; }
+        .time-box { background: #e7f5e0; padding: 15px; border-radius: 30px; }
+        .open { font-size: 2rem; font-weight: 800; color: #154f27; }
+        .warn { background: #ffd966; padding: 8px 20px; border-radius: 40px; display: inline-block; margin-top: 15px; font-weight: 700; }
+        .feature-grid { display: flex; flex-wrap: wrap; gap: 10px; margin: 15px 0; }
+        .feature-tag { background: #276f3a; color: white; padding: 8px 20px; border-radius: 40px; }
+        .dish-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .dish-item { background: #f3fae9; border-radius: 60px; padding: 12px 18px; border: 1px solid #aad4b3; }
+        .price { background: #ecb84c; border-radius: 30px; padding: 3px 12px; font-weight: 700; margin-left: 10px; }
+        @media (max-width:700px){ .dish-list{grid-template-columns:1fr;} td{display:block; width:100%;} th{display:none;} }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h1>🌿 NIE 餐厅 <span style="font-size:1.5rem; background:#276339; color:white; padding:5px 25px; border-radius:60px;">图书馆正下方</span></h1>
+    <div class="sub">🌴 热带绿植环绕 · 物美价廉各国美食 · 超大空间不愁座位</div>
+
+    <table>
+        <thead><tr><th>🕒 开放时间</th><th>🌱 功能 & 环境</th><th>🍜 推荐美食</th></tr></thead>
+        <tbody>
+        <tr>
+            <!-- 时间列 -->
+            <td>
+                <div class="time-box">
+                    <div class="open">周一至周五</div>
+                    <div style="font-size:2.5rem; font-weight:800;">8:00 – 15:00</div>
+                    <div class="warn">⚠️ 下午3点结束 · 周末休息</div>
+                    <div style="margin-top:20px;">公共假期不开放，千万别跑空</div>
+                </div>
+            </td>
+            <!-- 功能列 -->
+            <td>
+                <div style="font-weight:bold; font-size:1.4rem;">🪑 超大占地面积 · 座位无限</div>
+                <div class="feature-grid">
+                    <span class="feature-tag">麻辣香锅</span>
+                    <span class="feature-tag">鲜虾面</span>
+                    <span class="feature-tag">牛排</span>
+                    <span class="feature-tag">马来/印度/日料</span>
+                </div>
+                <ul style="margin:15px 0 0 20px;">
+                    <li>无辣不欢 · 清淡口味 全都有</li>
+                    <li>绿植环绕，就像在花园用餐</li>
+                    <li>商家极多，永远有座位</li>
+                </ul>
+            </td>
+            <!-- 美食列 -->
+            <td>
+                <div style="background:#f9eac3; border-radius:40px; padding:10px 20px; font-weight:700;">⭐ 强烈推荐 · 超高性价比</div>
+                <div class="dish-list" style="margin-top:15px;">
+                    <div class="dish-item">🥑 牛油果奶昔 <span class="price">1.8新</span></div>
+                    <div class="dish-item">🍲 海鲜泡饭</div>
+                    <div class="dish-item">🍝 鸡扒意面</div>
+                    <div class="dish-item">🍜 肉臊面</div>
+                </div>
+                <div style="margin-top:15px;">还有鲜香虾面、嫩滑牛排、印度咖喱...物美价廉！</div>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+    <!-- 底栏 -->
+    <div style="margin-top:25px; background:#c8e2c2; padding:15px 30px; border-radius:60px; display:flex; justify-content:space-between; align-items:center;">
+        <span style="font-weight:700; font-size:1.2rem;">📍 位于图书馆正下方 · 吃完就去学习</span>
+        <span style="background:#408354; color:white; padding:8px 25px; border-radius:60px;">周一至周五 8:00–15:00</span>
+    </div>
+</div>
+</body>
+</html>
